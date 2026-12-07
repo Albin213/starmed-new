@@ -198,7 +198,11 @@ function OwnedBrand({ brand, index, flip }: { brand: Brand; index: number; flip:
 
           {/* Logo plate */}
           <div className="absolute left-1/2 top-1/2 w-[46%] -translate-x-1/2 -translate-y-1/2">
-            <div className="relative grid aspect-[4/3] place-items-center rounded-3xl bg-white p-[10%] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.8),0_0_60px_-10px_var(--brand)] transition-transform duration-700 ease-premium group-hover:scale-[1.04]">
+            <div
+              className={`relative grid aspect-[4/3] place-items-center rounded-3xl p-[10%] shadow-[0_30px_80px_-20px_rgba(0,0,0,0.8),0_0_60px_-10px_var(--brand)] transition-transform duration-700 ease-premium group-hover:scale-[1.04] ${
+                brand.id === "dr-care" ? "bg-[#17120b]" : "bg-white"
+              }`}
+            >
               <Image src={brand.logo} alt={`${brand.name} logo`} width={320} height={240} className="max-h-full w-auto object-contain" />
             </div>
           </div>

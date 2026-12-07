@@ -2,10 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 
 const logos = [
-  { id: "starmed", src: "/images/logos/starmed-logo-main.png", name: "STARMED", w: 1910, h: 558, holo: false },
-  { id: "dada", src: "/images/logos/dada-shield.png", name: "DADA", w: 306, h: 351, holo: true },
-  { id: "dr-care", src: "/images/logos/drcare-logo.png", name: "Dr.Care", w: 351, h: 345, holo: true },
-  { id: "mediz", src: "/images/logos/mediz-logo.png", name: "Mediz", w: 477, h: 186, holo: true },
+  { id: "starmed", src: "/images/logos/starmed-ecg.png", name: "STARMED", w: 1920, h: 561 },
+  { id: "dada", src: "/images/logos/dada-shield.png", name: "DADA", w: 646, h: 893 },
+  { id: "dr-care", src: "/images/logos/drcare-logo.png", name: "Dr.Care", w: 440, h: 453 },
+  { id: "mediz", src: "/images/logos/mediz-logo.png", name: "Mediz", w: 468, h: 194 },
 ];
 
 const words = ["Certified", "Clinical-grade", "UAE & GCC", "2,000+ outlets", "CE 0123", "ISO 13485", "MOH"];
@@ -36,7 +36,9 @@ export function BrandMarquee() {
                 >
                   <span
                     className={`grid h-16 place-items-center rounded-2xl px-5 transition-all duration-500 group-hover:-translate-y-1 group-hover:shadow-[0_0_30px_-4px_rgba(75,123,255,0.7)] ${
-                      logo.holo ? "bg-white/90 group-hover:bg-white" : "border border-white/10 bg-white/[0.04]"
+                      logo.id === "dr-care"
+                        ? "bg-[#17120b] group-hover:bg-[#21190e]"
+                        : "bg-white/90 group-hover:bg-white"
                     }`}
                   >
                     <Image
@@ -45,14 +47,6 @@ export function BrandMarquee() {
                       width={logo.w}
                       height={logo.h}
                       className="h-11 w-auto"
-                      style={
-                        logo.holo
-                          ? undefined
-                          : {
-                              filter:
-                                "drop-shadow(0.6px 0 0 rgba(255,255,255,0.9)) drop-shadow(-0.6px 0 0 rgba(255,255,255,0.9)) drop-shadow(0 0.6px 0 rgba(255,255,255,0.9)) drop-shadow(0 -0.6px 0 rgba(255,255,255,0.9))",
-                            }
-                      }
                     />
                   </span>
                 </Link>

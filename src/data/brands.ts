@@ -7,7 +7,7 @@ export const brands: Brand[] = [
     "type": "owned",
     "tagline": "Leading Healthcare & Pharmaceutical Distribution",
     "description": "The parent flagship brand representing specialized pharmaceutical distribution, cold-chain temperature-controlled healthcare supplies, diabetic care accessories, mobility aids and instant cold therapy across UAE and GCC.",
-    "logo": "/images/logos/starmed-logo-main.png",
+    "logo": "/images/logos/starmed-ecg.png",
     "color": "#10b981",
     "badge": "Owned Brand",
     "established": "2020",
